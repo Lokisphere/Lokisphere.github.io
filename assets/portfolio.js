@@ -174,4 +174,4 @@ function animateHopper() {
   if('IntersectionObserver' in window) new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(canvas);
   draw();sync();
 }
-animateHopper();
+//animateHopper();
